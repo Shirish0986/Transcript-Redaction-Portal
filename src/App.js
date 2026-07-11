@@ -44,7 +44,7 @@ export default function TranscriptRedactionPortal() {
     formData.append('file', file);
 
     try {
-      const response = await fetch('http://localhost:5000/api/upload', {
+      const response = await fetch('https://transcript-redaction-portal-4a9t.onrender.com/api/upload', {
         method: 'POST',
         body: formData,
       });
